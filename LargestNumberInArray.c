@@ -22,11 +22,21 @@ for(int i=0;i<r2;i++){
     }
 }
 for(int i=0;i<r1;i++){
-    for(int j=0;j<c1;j++){
-        scanf("%d",&a[i][j]);
+    for(int j=0;j<c2;j++){
+        product[i][j]=0;
+      for(int k=0;k<c1;k++){
+        product[i][j]+=a[i][k]*b[k][j];
+      }
     }
 }
-
+printf("Here is the porduct of the two matrix:\n");
+for(int i=0;i<r1;i++){
+    for(int j=0;j<c2;j++){
+        printf("%d ",product[i][j]);
+      
+    }
+      printf("\n");
+}
  
 
 }
