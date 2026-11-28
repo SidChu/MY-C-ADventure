@@ -4,10 +4,7 @@ int main()
     int i;
     printf("Enter a number:");
     scanf("%d", &i);
-    if(i>7){
-        printf("Invalid number , please enter a number from 1-7");
-        return 0;
-    }
+   
     switch (i)
     {
         case 1:
@@ -30,6 +27,9 @@ printf("The day is Saturday");
 break;
  case 7:
 printf("The day is Sunday");
+break;
+default:
+printf("Invalid number");
 break;
     }
 }

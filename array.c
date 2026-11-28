@@ -1,23 +1,18 @@
 #include <stdio.h>
 int main()
 {
-    int A[3][3], B[3][3], C[3][3], i, j, a;
-    printf("Enter the elements for the matrix A[%d][%d]:\n", i, j);
-    for (i = 0; i < 3; i++)
+    int x[8], max = 0, second = 0;
+    printf("Enter the elements:");
+    for (int i = 0; i < 8; i++)
     {
-        for (j = 0; j < 3; j++)
+        scanf("%d", &x[i]);
+        if (x[i] > max)
         {
-
-            scanf("%d", &A[i][j]);
+            max = x[i];
         }
+        second = x[i - 1];
     }
-    printf("Enter the elements for the matrix B[%d][%d]:\n", i, j);
-    for (i = 0; i < 3; i++)
-    {
-        for (j = 0; j < 3; j++)
-        {
 
-            scanf("%d", &B[i][j]);
-        }
-    }
+    printf("Largest: %d\n", max);
+    printf("Second : %d", second);
 }
