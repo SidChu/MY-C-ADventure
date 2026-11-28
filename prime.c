@@ -1,28 +1,35 @@
-#include <stdio.h>
+#include<stdio.h>
+
 int main()
 {
-    int a = 2, n, i, prime;
-    printf("Enter a number :");
+    int n, i, count = 0;
+
+    printf("Enter a number: ");
     scanf("%d", &n);
-    while (a <= n)
+
+    if (n <= 1)
     {
-        i = 2;
-        prime = 1;
-
-        while (i < a)
-        {
-
-            if (a % i == 0)
-            {
-                prime = 0;
-                break;
-            }
-            i++;
-        }
-        if (prime == 1)
-        {
-            printf("%d\n", a);
-        }
-        a++;
+        printf("%d is not a prime number\n", n);
     }
+    else
+    {
+        for (i = 1; i <= n; i++)
+        {
+            if (n % i == 0)
+            {
+                count++;
+            }
+        }
+
+        if (count == 2)
+        {
+            printf("%d is a prime number\n", n);
+        }
+        else
+        {
+            printf("%d is not a prime number\n", n);
+        }
+    }
+
+    return 0;
 }

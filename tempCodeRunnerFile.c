@@ -1,8 +1,14 @@
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-    int a;
-    printf("Enter a number:");
-    scanf("%d",&a);
-    printf("%d",a/10);
+    int a, b, c,largest;
+    printf("Enter three numbers :");
+    scanf("%d %d %d", &a, &b, &c);
+    largest=a;
+    if(b>largest){
+    largest=b;
+    if(c>largest){
+    largest=c;}}
+    printf("The largest number is %d",largest);
+
 }
